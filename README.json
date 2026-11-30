@@ -77,7 +77,7 @@
                 "open_issues": 14,
                 "owner": "github",
                 "repo": "balanced-employee-ip-agreement",
-                "stars": 2252,
+                "stars": 2253,
                 "topics": [
                   "intellectual-property",
                   "law",
@@ -180,7 +180,7 @@
                 "open_issues": 19,
                 "owner": "mitchellh",
                 "repo": "vouch",
-                "stars": 5203,
+                "stars": 5202,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:50:34.245Z"
@@ -364,7 +364,7 @@
                 "open_issues": 3,
                 "owner": "nayafia",
                 "repo": "contributing-template",
-                "stars": 739,
+                "stars": 740,
                 "topics": [
                   "checklist",
                   "community",
@@ -416,11 +416,11 @@
                 "id": 68720867,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-11-29T17:47:07Z",
-                "open_issues": 650,
+                "last_commit": "2026-11-30T22:17:17Z",
+                "open_issues": 675,
                 "owner": "firstcontributions",
                 "repo": "first-contributions",
-                "stars": 57040,
+                "stars": 57054,
                 "topics": [
                   "beginner",
                   "beginner-friendly",
@@ -459,7 +459,7 @@
                 "open_issues": 1,
                 "owner": "matiassingers",
                 "repo": "awesome-readme",
-                "stars": 21787,
+                "stars": 21786,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -523,7 +523,7 @@
                 "open_issues": 16,
                 "owner": "nayafia",
                 "repo": "lemonade-stand",
-                "stars": 7709,
+                "stars": 7708,
                 "topics": [
                   "community",
                   "content",
@@ -639,7 +639,7 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-05-27T06:02:04Z",
-                "open_issues": 68,
+                "open_issues": 70,
                 "owner": "awesomeSBOM",
                 "repo": "awesome-sbom",
                 "stars": 605,
@@ -678,7 +678,7 @@
                 "open_issues": 98,
                 "owner": "ossf",
                 "repo": "criticality_score",
-                "stars": 1493,
+                "stars": 1492,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:50:34.245Z"
@@ -695,7 +695,7 @@
                 "id": 139729361,
                 "language": "Python",
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-25T17:37:21Z",
+                "last_commit": "2026-11-30T12:08:16Z",
                 "open_issues": 20,
                 "owner": "publiccodeyml",
                 "repo": "publiccode.yml",
@@ -787,7 +787,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:52:09.245Z",
+    "last_updated": "2026-11-30T22:36:52.588Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources related to how to do open source projects",
